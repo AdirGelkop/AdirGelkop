@@ -34,7 +34,7 @@
 </div>
 
 ## 🌐 Connect With Me
-- **Collaboration**: Open to discussing AI/ML/DL projects and technical partnerships
+- **Collaboration**: Open to discussing any technical partnerships
 
 ---
 <div align="center">
