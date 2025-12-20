@@ -14,19 +14,17 @@
 </div>
 
 ## 🎯 Solutions Architect & Technology Innovator
-- **Innovation Focus**: LLMs, RAG Systems, Machine Learning & Deep Learning
-- **Impact**: Building next-generation AI solutions that bridge research with real-world applications
-- **Architecture Expertise**: Designing scalable solutions at the intersection RF & Network technologies
-- **Academic Journey**: B.Sc Computer Science (HIT) | Currently pursuing M.Sc Computer Science (Reichman University)
+- **Innovation Focus**: Cloud, DevOps, Algorithmics, ML & DL
+- **Academic Journey**: Technical Practical Engineer Diploma in Software Eng. | B.Sc. Computer Science (HIT) | Currently pursuing M.Sc. Computer Science (Reichman University)
 
 ## 🛠️ Technology Stack
-- **Cloud Platforms**: AWS | NVIDIA AI Platform  
+- **Cloud Platforms**: AWS | Azure
 - **AI & Machine Learning**: LLMs / NLP | RAG Architecture | DL | Neural Networks | Computer Vision
-- **Specializations**: Network Architecture | IP CIDR | RF Technologies | Network Management Systems | M&C Systems
+- **Specializations**: Network Architecture | IP | RF Technologies | Network Management Systems | M&C Systems
 
 ## 🔬 What I Do
-- **Startup Innovation**: Co-founding and building technology ventures that enhance inventory & Sales productivity
-- **Academic Research**: Excited to contribute to the advancement of AI/ML methodologies through thesis research soon
+- **Startup Innovation**: Co-Founding and building technologies
+- **Academic Research**: Excited to contribute to the advancement of of our world through thesis research
 - **Architecting Communication Solutions**: Transforming complex technical challenges into end-to-end communication systems
 
 <div align="center">
