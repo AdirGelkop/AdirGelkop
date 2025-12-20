@@ -39,6 +39,6 @@
 ---
 <div align="center">
   
-*"At the intersection of academic rigor and entrepreneurial innovation, building the AI solutions of tomorrow"* 
+*"At the intersection of Academia and Entrepreneurship"* 
 
 </div>
