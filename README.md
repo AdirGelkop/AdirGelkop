@@ -13,6 +13,7 @@
 
 ## 🎯 Solutions Architect & Technology Innovator
 - **Innovation Focus**: Cloud, DevOps, Algorithmics, ML & DL
+- **Community**: AWS Student Builder Group Leader @ Reichman University | Flip the Script mentor
 - **Academic Journey**: Technical Practical Engineer Diploma in Software Eng. | B.Sc. Computer Science (HIT) | Currently pursuing M.Sc. Computer Science (Reichman University)
 
 ## 🛠️ Technology Stack
@@ -22,7 +23,7 @@
 
 ## 🔬 What I Do
 - **Startup Innovation**: Co-Founding and building technologies
-- **Academic Research**: Excited to contribute to the advancement of of our world through thesis research
+- **Academic Research**: Excited to contribute to the advancement of our world through thesis research
 - **Architecting Communication Solutions**: Transforming complex technical challenges into end-to-end communication systems
 
 <div align="center">
